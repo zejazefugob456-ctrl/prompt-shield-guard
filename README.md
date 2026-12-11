@@ -54,3 +54,16 @@ if not result.allowed:
 ## License
 
 MIT License — see [LICENSE](LICENSE).
+
+
+---
+
+## 🌐 关注【AI红队】全网官方矩阵 / Follow AI Red Team
+
+| 平台 | 官方账号 | 直达方式 / 亮点 |
+| --- | --- | --- |
+| **微信公众号** | **AI红队** | 微信搜索 `AI红队`，后台回复 **`开源`** 直达全部每日开源源码总库 |
+| **X (Twitter)** | **[@autospaceking](https://x.com/autospaceking)** | `AI Red Team · Felix` — 每日英文开源速报与基准数据 |
+| **B站 (Bilibili)** | **[AI红队](https://space.bilibili.com/179435298)** | 16:9 黑白钢笔漫画硬核科普视频 |
+| **抖音 (Douyin)** | **AI红队**（抖音号：`MVUU`） | 抖音搜索 `AI红队`，1 分钟看懂每日硬核开源神器 |
+| **小红书** | **AI红队** | 每日 ≥4 张零乱码硬核架构图与红队打分卡 |
